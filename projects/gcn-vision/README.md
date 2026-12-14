@@ -22,9 +22,13 @@ The monorepo includes Laravel API code, a Next.js web application and a separate
 
 ## Portfolio scope
 
-The implementation, internal strategy, provider configuration, operational data and commercial UI assets remain private.
+The complete implementation, internal strategy, provider configuration, operational data and commercial UI assets remain private.
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
+
+## Original-source sample
+
+[AI output validation result contract](sample/README.md) — original PHP result object, with independent synthetic tests. This sample exposes the outcome contract only, not the guardrail engine or production policies.
 
 ## Standalone reference example
 
