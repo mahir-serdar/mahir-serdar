@@ -44,7 +44,7 @@ These projects demonstrate the types of systems I design and develop. Selected p
 | [Nivora Form](projects/nivora-form/README.md) | Forms, submissions and workflow automation |
 | [EOS backend](projects/eos-app/README.md) / [customer mobile](projects/eos-mobil-customer/README.md) / [employee mobile](projects/eos-mobil-employee/README.md) | Laravel administration and Flutter client applications |
 
-These are public overviews and a selected document-normalization code sample; the original complete implementations remain private. Related repositories are grouped to avoid presenting different versions or clients as unrelated products.
+These are public overviews, a selected original document-normalization code sample and newly written AI-assisted reference examples for [workflow transitions](projects/gcn-vision/reference/README.md), [inventory movements](projects/nivora-marketplace/reference/README.md) and [template rendering](projects/nivora-form/reference/README.md). The references are illustrative, not production source or historical authorship claims; the original complete implementations remain private. Related repositories are grouped to avoid presenting different versions or clients as unrelated products.
 
 ## Engineering approach
 

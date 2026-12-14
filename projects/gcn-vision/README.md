@@ -26,4 +26,8 @@ The implementation, internal strategy, provider configuration, operational data 
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Standalone reference example
+
+[Role-based workflow transitions](reference/README.md) — newly written AI-assisted illustration with synthetic tests. It is not extracted production code.
+
 [Back to portfolio](../README.md) · [Mahir Serdar](https://github.com/mahir-serdar)

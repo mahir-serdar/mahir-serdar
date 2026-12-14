@@ -1,0 +1,28 @@
+name: PHP portfolio reference examples
+on:
+  push:
+    paths:
+      - 'projects/**/reference/**'
+      - '.github/workflows/php-reference.yml'
+  pull_request:
+    paths:
+      - 'projects/**/reference/**'
+      - '.github/workflows/php-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: php -v
+      - run: |
+          php -r 'if (PHP_VERSION_ID < 80200) exit(1);'
+          for dir in projects/gcn-vision/reference projects/nivora-marketplace/reference projects/nivora-form/reference; do
+            for file in "$dir"/*.php; do php -l "$file" || exit 1; done
+            php "$dir/test.php" || exit 1
+          done

@@ -26,4 +26,8 @@ This is a related implementation of the Nivora Marketplace project family, not p
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Related reference example
+
+[Inventory movement rules](../nivora-marketplace/reference/README.md) is a newly written AI-assisted illustrative example shared with the Nivora Marketplace case study, not source from either private application.
+
 [Back to portfolio](../README.md) · [Mahir Serdar](https://github.com/mahir-serdar)

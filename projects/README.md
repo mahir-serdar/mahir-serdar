@@ -14,4 +14,12 @@ Selected case studies from my software engineering portfolio. These nine reposit
 | [EOS — Customer Mobile Application](eos-mobil-customer/README.md) | Mobile customer workflows | Flutter, Dart, Firebase, REST APIs |
 | [EOS — Employee Mobile Application](eos-mobil-employee/README.md) | Mobile operational workflows | Flutter, Dart, Firebase, REST APIs |
 
+## Standalone reference examples
+
+The following AI-assisted illustrative examples are newly written, not extracted production code. They are independently testable using PHP without external services.
+
+- [Workflow transitions](gcn-vision/reference/README.md)
+- [Inventory movements](nivora-marketplace/reference/README.md) (shared commerce project family)
+- [Escaped template rendering](nivora-form/reference/README.md)
+
 [Main profile](../README.md)
