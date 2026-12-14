@@ -1,16 +1,46 @@
-## Hi there 👋
+# Mahir Serdar
 
-<!--
-**mahir-serdar/mahir-serdar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer | Backend & Full-Stack Development | Enterprise Software**
 
-Here are some ideas to get you started:
+Software engineer developing business applications since 2000, with experience across ERP, e-commerce, SaaS, business process automation and product development. I focus on turning complex operational requirements into maintainable software, from architecture and database design to implementation, testing and deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Izmir, Türkiye. Open to senior software engineering, backend and full-stack opportunities, including remote roles.
+
+## Technical expertise
+
+| Area | Technologies and practices |
+| --- | --- |
+| Backend | PHP, Laravel, Python, REST APIs |
+| Web applications | JavaScript, TypeScript, React, Next.js |
+| Data | SQL, relational database design, SQLite |
+| Infrastructure | Linux, Docker, SSH, Traefik, Git, GitHub Actions |
+| Automation | AI-assisted document processing, OCR, workflow automation |
+| Engineering | Multi-tenant architecture, role-based access, automated testing, CI, security-conscious development |
+
+## Selected engineering projects
+
+These projects demonstrate the types of systems I design and develop. Source repositories are being prepared for selective publication; this overview does not imply that the complete source code or a live service is publicly available.
+
+| Project | Engineering focus |
+| --- | --- |
+| **Server Manager** | Python desktop tooling for SSH-based server administration, Docker orchestration and deployment workflows. |
+| **TopluYaşam** | Multi-tenant property and residential management software covering financial workflows, resident records and workforce administration. |
+| **CampFlow** | Local-first OCR and document capture workflows using Python, OpenCV and Tesseract, with web administration components. |
+| **Moola Event** | Business operations software for event planning, client management, supplier coordination and commercial workflows. |
+| **FişAkış** | AI-assisted receipt extraction, WhatsApp ingestion, expense approval and reporting. |
+| **Nivora Bridge** | Bilingual portfolio web application with reusable frontend components and containerized infrastructure. |
+
+## Engineering approach
+
+- Design around real business requirements and clear domain boundaries.
+- Build reusable services, reliable data models and maintainable integrations.
+- Consider privacy, authorization and tenant isolation throughout development.
+- Use automated tests, reproducible builds and dependency reviews to validate changes.
+- Keep sensitive data and internal operational material out of public portfolio editions.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mahir-serdar/)
+- [Nivora Cloud — engineering projects](https://github.com/Nivora-Cloud)
+
+**Open to work:** Senior Software Engineer · Backend Engineer · Full-Stack Engineer
