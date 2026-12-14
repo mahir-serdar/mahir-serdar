@@ -26,6 +26,10 @@ This is a related implementation of the Nivora Marketplace project family, not p
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Related original-source sample
+
+[Sales movement normalization DTO](../nivora-marketplace/sample/README.md) is extracted from the newer Nivora Marketplace implementation, not claimed as source from this earlier repository.
+
 ## Related reference example
 
 [Inventory movement rules](../nivora-marketplace/reference/README.md) is a newly written AI-assisted illustrative example shared with the Nivora Marketplace case study, not source from either private application.

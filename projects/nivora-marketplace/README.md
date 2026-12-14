@@ -26,6 +26,10 @@ Client-specific implementation, accounting records, partner API configuration, b
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Original-source sample
+
+[Sales movement normalization DTO](sample/README.md) — original integration adapter with synthetic tests. Demonstrates field mapping, fallback behavior and serialization; limitations of legacy monetary arithmetic and runtime data handling are documented.
+
 ## Standalone reference example
 
 [Inventory movement rules](reference/README.md) — newly written AI-assisted illustration with synthetic tests. It is not extracted production code.
