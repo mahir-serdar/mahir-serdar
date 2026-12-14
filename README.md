@@ -19,7 +19,7 @@ Based in Izmir, Türkiye. Open to senior software engineering, backend and full-
 
 ## Selected engineering projects
 
-These projects demonstrate the types of systems I design and develop. Source repositories are being prepared for selective publication; this overview does not imply that the complete source code or a live service is publicly available.
+These projects demonstrate the types of systems I design and develop. Selected public portfolio editions are linked below; other projects remain private. Public samples do not imply a live commercial service.
 
 | Project | Engineering focus |
 | --- | --- |
@@ -27,8 +27,8 @@ These projects demonstrate the types of systems I design and develop. Source rep
 | **TopluYaşam** | Multi-tenant property and residential management software covering financial workflows, resident records and workforce administration. |
 | **CampFlow** | Local-first OCR and document capture workflows using Python, OpenCV and Tesseract, with web administration components. |
 | **Moola Event** | Business operations software for event planning, client management, supplier coordination and commercial workflows. |
-| **FişAkış** | AI-assisted receipt extraction, WhatsApp ingestion, expense approval and reporting. |
-| **Nivora Bridge** | Bilingual portfolio web application with reusable frontend components and containerized infrastructure. |
+| **[FişAkış — code samples](https://github.com/Nivora-Cloud/fisakis-portfolio)** | AI-assisted receipt extraction, WhatsApp ingestion, expense approval and reporting. |
+| **[Nivora Bridge — frontend source](https://github.com/Nivora-Cloud/bridge-portfolio)** | Bilingual portfolio web application with reusable frontend components and containerized infrastructure. |
 
 ## Engineering approach
 
