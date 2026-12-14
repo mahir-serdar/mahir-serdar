@@ -4,6 +4,7 @@ on:
     paths:
       - 'projects/**/reference/**'
       - 'projects/gcn-vision/sample/**'
+      - 'projects/nivora-form/sample/**'
       - 'projects/eos-app/sample/**'
       - 'projects/nivora-marketplace/sample/**'
       - '.github/workflows/php-reference.yml'
@@ -11,6 +12,7 @@ on:
     paths:
       - 'projects/**/reference/**'
       - 'projects/gcn-vision/sample/**'
+      - 'projects/nivora-form/sample/**'
       - 'projects/eos-app/sample/**'
       - 'projects/nivora-marketplace/sample/**'
       - '.github/workflows/php-reference.yml'
@@ -28,7 +30,7 @@ jobs:
       - run: php -v
       - run: |
           php -r 'if (PHP_VERSION_ID < 80200) exit(1);'
-          for dir in projects/eos-app/sample projects/gcn-vision/sample projects/gcn-vision/reference projects/nivora-marketplace/sample projects/nivora-marketplace/reference projects/nivora-form/reference; do
+          for dir in projects/eos-app/sample projects/gcn-vision/sample projects/gcn-vision/reference projects/nivora-marketplace/sample projects/nivora-marketplace/reference projects/nivora-form/sample projects/nivora-form/reference; do
             for file in "$dir"/*.php; do php -l "$file" || exit 1; done
             php "$dir/test.php" || exit 1
           done

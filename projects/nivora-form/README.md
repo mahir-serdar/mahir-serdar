@@ -26,6 +26,10 @@ Form responses, commercial assets, payment configuration and implementation are 
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Source-derived sample
+
+[Dynamic form placeholder parser](sample/README.md) — a sanitized adaptation of the original form-field traversal and placeholder substitution logic. Production model dependencies, meeting-specific attributes and raw HTML formatting are excluded; selection and output-context changes are documented and tested.
+
 ## Standalone reference example
 
 [Escaped template rendering](reference/README.md) — newly written AI-assisted illustration with synthetic tests. It is not extracted production code.
