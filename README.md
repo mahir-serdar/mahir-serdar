@@ -23,10 +23,10 @@ These projects demonstrate the types of systems I design and develop. Selected p
 
 | Project | Engineering focus |
 | --- | --- |
-| **Server Manager** | Python desktop tooling for SSH-based server administration, Docker orchestration and deployment workflows. |
-| **TopluYaşam** | Multi-tenant property and residential management software covering financial workflows, resident records and workforce administration. |
-| **CampFlow** | Local-first OCR and document capture workflows using Python, OpenCV and Tesseract, with web administration components. |
-| **Moola Event** | Business operations software for event planning, client management, supplier coordination and commercial workflows. |
+| **[Server Manager — code samples](https://github.com/Nivora-Cloud/server-manager-portfolio)** | Python desktop tooling for SSH-based server administration, Docker orchestration and deployment workflows. |
+| **[TopluYaşam — code samples](https://github.com/Nivora-Cloud/topluyasam-portfolio)** | Multi-tenant property and residential management software covering financial workflows, resident records and workforce administration. |
+| **[CampFlow — project overview](https://github.com/Nivora-Cloud/campflow-ocr)** | Local-first OCR and document capture workflows using Python, OpenCV and Tesseract, with web administration components. |
+| **[Moola Event — code samples](https://github.com/Nivora-Cloud/moola-event-portfolio)** | Business operations software for event planning, client management, supplier coordination and commercial workflows. |
 | **[FişAkış — code samples](https://github.com/Nivora-Cloud/fisakis-portfolio)** | AI-assisted receipt extraction, WhatsApp ingestion, expense approval and reporting. |
 | **[Nivora Bridge — frontend source](https://github.com/Nivora-Cloud/bridge-portfolio)** | Bilingual portfolio web application with reusable frontend components and containerized infrastructure. |
 
