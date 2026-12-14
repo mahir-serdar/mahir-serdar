@@ -22,7 +22,11 @@ The processing code separates input handling, preprocessing, extraction, normali
 
 ## Portfolio scope
 
-No document images, personal records, raw MRZ fixtures, deployment settings or source code are published in this overview. Extraction is not identity verification or fraud detection.
+No document images, personal records, raw MRZ fixtures or deployment settings are published. The full application remains private. Extraction is not identity verification or fraud detection.
+
+## Source sample
+
+[Inspect the Python normalization modules and tests](sample/README.md). This independently testable excerpt demonstrates the structured output boundary without exposing a live API or document data.
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 

@@ -5,7 +5,7 @@ Selected case studies from my software engineering portfolio. These nine reposit
 | Project | Focus | Technology |
 | --- | --- | --- |
 | [GCN Vision / GINO](gcn-vision/README.md) | Enterprise AI and knowledge workflows | PHP, Laravel 12, React 19, Next.js 16, Docker |
-| [Document Scanner Service](document-scanner-service/README.md) | On-premise document extraction API | Python, FastAPI, Pydantic, OpenCV, Tesseract, Docker |
+| [Document Scanner Service — overview and code sample](document-scanner-service/README.md) | On-premise document extraction API | Python, FastAPI, Pydantic, OpenCV, Tesseract, Docker |
 | [Marketplace — Earlier Implementation](marketplace/README.md) | Multi-channel commerce operations | PHP, Laravel 11, Livewire 3, SQL |
 | [Nivora ERP](nivora-erp/README.md) | Modular enterprise resource planning | PHP 8.2, Laravel 11, SQL |
 | [Nivora Marketplace](nivora-marketplace/README.md) | Commerce integration and operations | PHP, Laravel 11, Livewire 3, SQL |

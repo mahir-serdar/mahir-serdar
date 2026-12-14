@@ -38,13 +38,13 @@ These projects demonstrate the types of systems I design and develop. Selected p
 | Project family | Engineering focus |
 | --- | --- |
 | [GCN Vision / GINO](projects/gcn-vision/README.md) | Enterprise AI, structured workflows and organizational knowledge |
-| [Document Scanner Service](projects/document-scanner-service/README.md) | On-premise Python document extraction API |
+| [Document Scanner Service — code sample](projects/document-scanner-service/README.md) | On-premise Python document extraction API |
 | [Nivora ERP](projects/nivora-erp/README.md) | Modular enterprise business applications |
 | [Nivora Marketplace](projects/nivora-marketplace/README.md) / [earlier implementation](projects/marketplace/README.md) | Commerce integrations, inventory and order operations |
 | [Nivora Form](projects/nivora-form/README.md) | Forms, submissions and workflow automation |
 | [EOS backend](projects/eos-app/README.md) / [customer mobile](projects/eos-mobil-customer/README.md) / [employee mobile](projects/eos-mobil-employee/README.md) | Laravel administration and Flutter client applications |
 
-These are public overviews; the original implementations remain private. Related repositories are grouped to avoid presenting different versions or clients as unrelated products.
+These are public overviews and a selected document-normalization code sample; the original complete implementations remain private. Related repositories are grouped to avoid presenting different versions or clients as unrelated products.
 
 ## Engineering approach
 
