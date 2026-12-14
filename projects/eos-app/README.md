@@ -26,4 +26,8 @@ The legacy backend is described for portfolio review only. Resident records, fin
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
 
+## Original-source sample
+
+[Survey API compatibility and validation-message adapters](sample/README.md) — two original helper files and one verbatim function excerpt with synthetic tests. Demonstrates legacy client-facing question-type mapping and validation-message normalization. The differing selection mappings and input limitations are documented; no complete API or financial workflow is included.
+
 [Back to portfolio](../README.md) · [Mahir Serdar](https://github.com/mahir-serdar)

@@ -10,7 +10,7 @@ Selected case studies from my software engineering portfolio. These nine reposit
 | [Nivora ERP](nivora-erp/README.md) | Modular enterprise resource planning | PHP 8.2, Laravel 11, SQL |
 | [Nivora Marketplace — overview and code sample](nivora-marketplace/README.md) | Commerce integration and operations | PHP, Laravel 11, Livewire 3, SQL |
 | [Nivora Form](nivora-form/README.md) | Digital forms and workflow management | PHP 8.2, Laravel 11, SQL |
-| [EOS — Management Backend](eos-app/README.md) | Property and workforce administration | PHP 8.1, Laravel 10, Laravel Passport, SQL |
+| [EOS — Management Backend — code sample](eos-app/README.md) | Property and workforce administration | PHP 8.1, Laravel 10, Laravel Passport, SQL |
 | [EOS — Customer Mobile Application](eos-mobil-customer/README.md) | Mobile customer workflows | Flutter, Dart, Firebase, REST APIs |
 | [EOS — Employee Mobile Application](eos-mobil-employee/README.md) | Mobile operational workflows | Flutter, Dart, Firebase, REST APIs |
 
@@ -19,6 +19,7 @@ Selected case studies from my software engineering portfolio. These nine reposit
 - [AI output validation result contract](gcn-vision/sample/README.md)
 - [Document normalization](document-scanner-service/sample/README.md)
 - [Sales movement normalization DTO](nivora-marketplace/sample/README.md)
+- [Survey API compatibility and validation adapters](eos-app/sample/README.md)
 
 ## Standalone reference examples
 
