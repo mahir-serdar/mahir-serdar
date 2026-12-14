@@ -1,0 +1,17 @@
+# Additional engineering projects
+
+Selected case studies from my software engineering portfolio. These nine repository overviews describe related product families and legacy implementations as well as newer work. They are not nine independent commercial products. The underlying repositories remain private.
+
+| Project | Focus | Technology |
+| --- | --- | --- |
+| [GCN Vision / GINO](gcn-vision/README.md) | Enterprise AI and knowledge workflows | PHP, Laravel 12, React 19, Next.js 16, Docker |
+| [Document Scanner Service](document-scanner-service/README.md) | On-premise document extraction API | Python, FastAPI, Pydantic, OpenCV, Tesseract, Docker |
+| [Marketplace — Earlier Implementation](marketplace/README.md) | Multi-channel commerce operations | PHP, Laravel 11, Livewire 3, SQL |
+| [Nivora ERP](nivora-erp/README.md) | Modular enterprise resource planning | PHP 8.2, Laravel 11, SQL |
+| [Nivora Marketplace](nivora-marketplace/README.md) | Commerce integration and operations | PHP, Laravel 11, Livewire 3, SQL |
+| [Nivora Form](nivora-form/README.md) | Digital forms and workflow management | PHP 8.2, Laravel 11, SQL |
+| [EOS — Management Backend](eos-app/README.md) | Property and workforce administration | PHP 8.1, Laravel 10, Laravel Passport, SQL |
+| [EOS — Customer Mobile Application](eos-mobil-customer/README.md) | Mobile customer workflows | Flutter, Dart, Firebase, REST APIs |
+| [EOS — Employee Mobile Application](eos-mobil-employee/README.md) | Mobile operational workflows | Flutter, Dart, Firebase, REST APIs |
+
+[Main profile](../README.md)
