@@ -23,8 +23,12 @@ The repository contains a Laravel core and separately organized business modules
 
 ## Portfolio scope
 
-Includes third-party packaged modules. This overview does not claim original authorship of those components or grant redistribution rights. Source, uploaded records and operational configuration remain private.
+Includes third-party packaged modules. This overview does not claim original authorship of those components or grant redistribution rights. Complete source, uploaded records and operational configuration remain private.
 
 This page is a public engineering overview, not an installable application or a claim that all features have been independently tested. No source-code license is granted by this page.
+
+## Source-derived sample
+
+[Context-sensitive menu preference](sample/README.md) — isolated adaptation of a custom presentation helper introduced in a structural-change commit. No host mappings, authentication logic or third-party package source included. An original route diagnostic remains private because its authorship is unresolved.
 
 [Back to portfolio](../README.md) · [Mahir Serdar](https://github.com/mahir-serdar)

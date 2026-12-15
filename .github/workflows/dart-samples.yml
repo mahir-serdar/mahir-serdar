@@ -1,0 +1,35 @@
+name: Dart portfolio samples
+on:
+  push:
+    paths:
+      - 'projects/eos-mobil-*/sample/**'
+      - '.github/workflows/dart-samples.yml'
+  pull_request:
+    paths:
+      - 'projects/eos-mobil-*/sample/**'
+      - '.github/workflows/dart-samples.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        sample: [eos-mobil-customer, eos-mobil-employee]
+    defaults:
+      run:
+        working-directory: projects/${{ matrix.sample }}/sample
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
+        with:
+          sdk: '3.8.1'
+      - run: dart --version
+      - run: dart pub get --offline
+      - run: dart analyze --fatal-infos
+      - run: dart run test.dart

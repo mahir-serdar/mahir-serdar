@@ -28,7 +28,7 @@ This page is a public engineering overview, not an installable application or a 
 
 ## Related original-source sample
 
-[Sales movement normalization DTO](../nivora-marketplace/sample/README.md) is extracted from the newer Nivora Marketplace implementation, not claimed as source from this earlier repository.
+[Sales movement normalization DTO](../nivora-marketplace/sample/README.md) is published once for both commerce repositories. The source file was verified byte-for-byte identical in both versions (Git blob `138a7bb84ed8a41278bff8c091fd00ed10f29f1a`).
 
 ## Related reference example
 
